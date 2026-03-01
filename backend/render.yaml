@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: nodemailer-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        scope: any
+      - key: DB_NAME
+        value: emaildb
+      - key: EMAIL_USER
+        scope: any
+      - key: EMAIL_PASSWORD
+        scope: any
+      - key: FRONTEND_URL
+        scope: any
+      - key: CORS_ORIGIN
+        scope: any
+      - key: PORT
+        value: 5000

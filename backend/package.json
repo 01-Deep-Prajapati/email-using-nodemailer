@@ -1,0 +1,26 @@
+{
+  "name": "nodemailer-backend",
+  "version": "1.0.0",
+  "description": "Email subscription backend - Node.js + Express + MongoDB",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "email",
+    "newsletter",
+    "mongodb",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongodb": "^6.3.0",
+    "nodemailer": "^8.0.1"
+  }
+}
