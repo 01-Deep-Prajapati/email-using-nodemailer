@@ -59,14 +59,17 @@ async function connectMongo() {
 
 // Setup Nodemailer transporter
 // Using Gmail as example - update with your email provider
+
 const transporter = nodemailer.createTransport({
-  service: "gmail",
+  host: "smtp.gmail.com",
+  port: 465,
+  secure: true,
+  family: 4,
   auth: {
-    user: process.env.EMAIL_USER || "your-email@gmail.com",
-    pass: process.env.EMAIL_PASSWORD || "your-app-password",
+    user: process.env.EMAIL_USER,
+    pass: process.env.EMAIL_PASSWORD,
   },
 });
-
 // Email template
 function getEmailTemplate(email) {
   return {
