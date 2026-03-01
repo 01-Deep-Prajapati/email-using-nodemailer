@@ -173,8 +173,8 @@ app.post("/api/subscribe", async (req, res) => {
       id: result.insertedId,
     });
   } catch (error) {
-    console.error("✗ Error:", error.message);
-    res.status(500).json({ message: "Server error. Please try again later." });
+    console.error("✗ Error:", error);
+    res.status(500).json({ message: error });
   }
 });
 
